@@ -41,7 +41,12 @@ jobs:
           mkdir -p build/web
           godot --headless --path . --export-release "Web" build/web/index.html
 
-      - name: Copy mission archive\n        run: |\n          mkdir -p build/web/archive\n          cp -R site/. build/web/archive/\n\n      - name: Configure Pages
+      - name: Copy mission archive
+        run: |
+          mkdir -p build/web/archive
+          cp -R site/. build/web/archive/
+
+      - name: Configure Pages
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
