@@ -20,3 +20,4 @@ WASD move, Shift sprint, mouse look, E interact / continue dialogue, 1-6 choose,
 - `docs/DATA_FORMATS.md` narrative JSON formats
 - `docs/CHARACTER_STANDINS.md` what is established vs PROPOSED for the crew
 - `docs/DEVELOPMENT_LOG.md` phase status, what is and is not verified
+- yes
