@@ -37,7 +37,9 @@ jobs:
           cp -r templates/templates/. "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable/"
 
       - name: Export web build
-        run: godot --headless --path . --export-release "Web" build/web/index.html
+        run: |
+          mkdir -p build/web
+          godot --headless --path . --export-release "Web" build/web/index.html
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
